@@ -1,5 +1,11 @@
 # End-to-End Web Scraping, EDA & ML Pipeline
 
+![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange?logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
+
+A two-part data science project covering API and HTML scraping, exploratory data analysis, and supervised classification.
+
 A two-part data science project covering API and HTML scraping, exploratory data analysis, and supervised classification.
 
 ## Part A: Steam Game Reviews & Sentiment Analysis
